@@ -8,6 +8,9 @@ La obra reúne veinticinco capítulos con referencias bíblicas, patrísticas y 
 
 El sitio está desarrollado con HTML, CSS y JavaScript, con imágenes y recursos locales. Dispone de búsqueda, ajustes de lectura, marcadores y una versión del libro en Markdown. La página principal se encuentra en `index.html`; las páginas interiores y los recursos se organizan en la carpeta `sitio/`.
 
+https://marcofmayta.github.io/ADMIRABILE_COMMERCIVM
+https://marcofmayta.github.io/ADMIRABILE_COMMERCIVM/sitio/lectura.html
+
 Es una obra independiente de divulgación; no constituye un documento oficial del Magisterio de la Iglesia.
 
 - [La obra](index.html)
